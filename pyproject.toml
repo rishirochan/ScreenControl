@@ -1,0 +1,12 @@
+[project]
+name = "screencontrol"
+version = "0.1.0"
+description = "Course automation agent with AI summarization"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "playwright>=1.40.0",
+    "groq>=0.4.0",
+    "httpx>=0.25.0",
+    "python-dotenv>=1.0.0",
+]
